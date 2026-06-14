@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "nom": "marieme",
+      "email": "marieme06",
+      "mdp": "0610",
+      "id": "5PxytrCUsD0"
+    },
+    {
+      "nom": "fatou",
+      "email": "fatou06",
+      "mdp": "0611",
+      "id": "XN5syCQ8kRw"
+    },
+    {
+      "nom": "omar",
+      "email": "omar",
+      "insMdp": "1234",
+      "id": "Nc0zzQbO4Ek"
+    },
+    {
+      "nom": "modou",
+      "email": "modou",
+      "insMdp": "1234",
+      "id": "YottLBq7wWQ"
+    },
+    {
+      "nom": "Bineta NDIAYE",
+      "email": "bineta",
+      "insMdp": "1234",
+      "id": "WExJh8tImZw"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "1",
+      "nom": "marieme"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
